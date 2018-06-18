@@ -1,0 +1,7 @@
+[Welcome](https://github.com/madipfaff/betateam/wiki)
+
+### Getting Started
+[Project Introduction](https://github.com/madipfaff/betateam/wiki/Project-Introduction)
+
+### Lesson #1
+[How To Start](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-How-to-Start)
