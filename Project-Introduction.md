@@ -23,4 +23,8 @@ We’ll be learning **how to build a personal portfolio website** 🖥. It is mo
 
 _Excited?!_ Well, let's get started!!!!! ⭐️ 
 
+
+***
+
+
 [Next > Lesson #1: How to Start](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-How-to-Start)
