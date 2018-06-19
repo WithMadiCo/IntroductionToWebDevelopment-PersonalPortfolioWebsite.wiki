@@ -14,3 +14,6 @@ Take away the context of it, and you have a question that points to one of the b
 
 
 ***
+
+
+[Next > Lesson #1: What's In Your Toolbox](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-What's-In-Your-Toolbox)
