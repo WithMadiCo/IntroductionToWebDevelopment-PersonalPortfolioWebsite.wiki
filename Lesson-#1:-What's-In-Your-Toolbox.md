@@ -27,6 +27,8 @@ I’ve always loved Slack, but there are several other communication platforms o
 
 **_Why use a version control software?_** I always put every project on github, because you can never predict when your laptop is going to crash/get stolen and you don’t want to lose all the work you’ve done. In college, I started writing my essays in google drive so I can work anywhere and the auto-saves literally save my butt anytime my computer crashed. (And now, google drive has “revision history” so its now even a little more like git) 
 
+With a version control software you are able to work anywhere, with anyone, at anytime. _Pretty cool, huh?_
+
 ### Text Editors
 
 > Text Editor - interface that allows you to open and edit your code in an user-friendly environment
