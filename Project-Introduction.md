@@ -22,3 +22,5 @@ In this first class, we'll learn something you'll find useful regardless of any 
 We’ll be learning **how to build a personal portfolio website** 🖥. It is more than just coding a website, or copying content into a form, it’s having complete control over what is displayed and knowing exactly _what content_ to put out. This is how the technology of coding and personal coaching will go hand in hand 🤝. We'll learn how to format your webpage to best present your personal brand, but also develop the content on that page that best describes all that you're about. 
 
 _Excited?!_ Well, let's get started!!!!! ⭐️ 
+
+[Next > Lesson #1: How to Start](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-How-to-Start)
