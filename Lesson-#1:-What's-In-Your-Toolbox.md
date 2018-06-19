@@ -40,3 +40,8 @@ Text editors are like the autocorrect for your code. If you really wanted to, yo
 Are any of these tools absolutely necessary to succeed in technology? No. Do they make your life a whole lot easier, ABSOLUTELY. And if for no other reason, Momma Pfaff used to always say..
 
 >”If you look good, you feel good. If you feel good, you do good.”
+
+
+***
+
+[Next > Lesson #1: Hello World](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-Hello-World)
