@@ -8,4 +8,7 @@
   [What's In Your Toolbox](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-What's-In-Your-Toolbox)  
   [Hello World](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-Hello-World)
 
+
+***
+
 [Glossary](https://github.com/madipfaff/betateam/wiki/Glossary)
