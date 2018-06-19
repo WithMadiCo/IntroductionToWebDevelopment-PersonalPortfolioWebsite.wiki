@@ -6,3 +6,4 @@
 ### Lesson #1
   [How To Start](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-How-to-Start)  
   [What's In Your Toolbox](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-What's-In-Your-Toolbox)  
+  [Hello World](https://github.com/madipfaff/betateam/wiki/Lesson-%231:-Hello-World)
