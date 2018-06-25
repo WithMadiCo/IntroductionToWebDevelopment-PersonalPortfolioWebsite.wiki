@@ -14,13 +14,21 @@ When I start a new project or I'm in a new transition or even fine tuning my cra
 
 For this lesson, we are only going to focus on building one file - the `index.html` file in our own website repository.
 
-1. Use the repository you created from lesson #1 as your project repository for the class. (You can rename the repository to something different if you like). 
-1. Create a new branch for Lesson #2
-* Go to your repository 
-* Click the drop down at the top of the file list **branch:master**
-* Type a branch name (it can be anything, I'm using Lesson #2), into the new branch text box. 
-* Select the blue **Create branch** box to create the new branch
+In order to have your personal computer files synced with the files in your Github repository, we're going to have to go into **hacker status**😎. I was going to teach y'all how to code from your terminal/command line, but I would rather teach that virtually. Instead we're going to use a tool called **GitHub Desktop**.
 
-In order to have your personal computer files synced with the files in your Github repository, we're going to have to go into **hacker status**😎. 
+1. **Download** GitHub Desktop [here](https://desktop.github.com/)  
+1. **Install** on your computer/ **Authenticate** with your GitHub account [here](https://help.github.com/desktop/guides/getting-started-with-github-desktop/)
 
-1. Open your text editor (Atom or Sublime Text) to your project and it should be there all nice and pretty. 
+Once you've gotten GitHub Desktop all configured, we're going to start the groundwork for our `index.html` file and get all the basic setup ready for us to go to work!  
+
+3. **Use the repository** you created from lesson #1 as your project repository for the class. (You can rename the repository to something different if you like). 
+4. **Create a new branch** for Lesson #2  
+    * Go to your repository 
+    * Click the drop down at the top of the file list **branch:master**
+    * Type a branch name (it can be anything, I'm using Lesson #2), into the new branch text box. 
+    * Select the blue **Create branch** box to create the new branch
+
+We are going to be using this branch `Lesson #2` for all of our changes in this lesson. Remember you can commit changes as frequent as you like! I suggest being descriptive in your commit messages, for it is great practice and will come in handy if you want to refer back. 
+
+5. **Open your project in a text editor** (Atom or Sublime Text). This way it will be there all nice and pretty to work with.
+    * Open your text editor application 
