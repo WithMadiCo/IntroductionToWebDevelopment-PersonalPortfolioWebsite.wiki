@@ -18,10 +18,17 @@ In order to have your personal computer files synced with the files in your Gith
 
 1. **Download** GitHub Desktop [here](https://desktop.github.com/)  
 1. **Install** on your computer/ **Authenticate** with your GitHub account [here](https://help.github.com/desktop/guides/getting-started-with-github-desktop/)
+1. **Use the repository** you created from lesson #1 as your project repository for the class. (You can rename the repository to something other than `betateam` if you like). 
+1. Clone the repository to GitHub Desktop
+    * Open GitHub Desktop application
+    * Select `File` > `Clone Repository` to open a list of repositories associated with your GitHub account
+    * In the `Add Create Clone` option in the top of the choice box, select `Clone` and find the repository
+    * Determine where your project folder should reside on your personal computer. This is important for pulling up the project in later steps! 
+    * Celebrate 🎉 since your repository is now in the GitHub Desktop application!!! This will allow you to see your code changes in a more visually appealing place. 
 
 Once you've gotten GitHub Desktop all configured, we're going to start the groundwork for our `index.html` file and get all the basic setup ready for us to go to work!  
 
-3. **Use the repository** you created from lesson #1 as your project repository for the class. (You can rename the repository to something different if you like). 
+
 4. **Create a new branch** for Lesson #2  
     * Go to your repository 
     * Click the drop down at the top of the file list **branch:master**
