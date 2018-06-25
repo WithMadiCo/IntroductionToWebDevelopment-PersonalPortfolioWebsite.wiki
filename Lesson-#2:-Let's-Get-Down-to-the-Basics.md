@@ -15,6 +15,11 @@ When I start a new project or I'm in a new transition or even fine tuning my cra
 For this lesson, we are only going to focus on building one file - the `index.html` file in our own website repository.
 
 1. Use the repository you created from lesson #1 as your project repository for the class. (You can rename the repository to something different if you like). 
+1. Create a new branch for Lesson #2
+* Go to your repository 
+* Click the drop down at the top of the file list **branch:master**
+* Type a branch name (it can be anything, I'm using Lesson #2), into the new branch text box. 
+* Select the blue **Create branch** box to create the new branch
 
 In order to have your personal computer files synced with the files in your Github repository, we're going to have to go into **hacker status**😎. 
 
