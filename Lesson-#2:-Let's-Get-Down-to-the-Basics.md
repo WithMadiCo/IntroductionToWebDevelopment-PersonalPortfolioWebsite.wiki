@@ -1,5 +1,5 @@
 Now before we get started, I want you to know this one thing ☝️: 
-> it is more than okay (expected actually) if you don’t understand every word in the following lessons.
+> It is more than okay (expected actually) if you don’t understand every word in the following lessons.
 
 What I don't want you to do is stop. When you come up to a term that hasn't quite clicked yet, message in the slack channel **but keep on going**. This was one of my biggest challenges when starting computer science 💻. Computer Science is all about connecting the dots; combining the knowledge you do have to something new. 
 
@@ -11,8 +11,6 @@ Also, I found it easier to not think of this as an "Easy 10 Step Process to Beco
 When I start a new project or I'm in a new transition or even fine tuning my craft, I go back to the basics. I feel like most people try to breeze past this phase, because its not flashy or fun but its the foundation that'll bring you forward. 
 
 **HTML** (HyperText Markup Language) is the basic language for any web page. Its a prettified text file that defines the structure and presentation for web page content. Its the skeleton of your website, your web page without makeup on 💄. 
-
-For this lesson, we are only going to focus on building one file - the `index.html` file in our own website repository.
 
 In order to have your personal computer files synced with the files in your Github repository, we're going to have to go into **hacker status**😎. I was going to teach y'all how to code from your terminal/command line, but I would rather teach that virtually. Instead we're going to use a tool called **GitHub Desktop**.
 
@@ -26,10 +24,9 @@ In order to have your personal computer files synced with the files in your Gith
     * Determine where your project folder should reside on your personal computer. This is important for pulling up the project in later steps! 
     * Celebrate 🎉 since your repository is now in the GitHub Desktop application!!! This will allow you to see your code changes in a more visually appealing place. 
 
-Once you've gotten GitHub Desktop all configured, we're going to start the groundwork for our `index.html` file and get all the basic setup ready for us to go to work!  
+Once you've gotten GitHub Desktop all configured, we're going to start the groundwork. For this lesson, we are only going to focus on building one file - the `index.html` file in our own website repository.
 
-
-4. **Create a new branch** for Lesson #2  
+5. **Create a new branch** for Lesson #2  
     * Go to your repository 
     * Click the drop down at the top of the file list **branch:master**
     * Type a branch name (it can be anything, I'm using Lesson #2), into the new branch text box. 
@@ -37,5 +34,7 @@ Once you've gotten GitHub Desktop all configured, we're going to start the groun
 
 We are going to be using this branch `Lesson #2` for all of our changes in this lesson. Remember you can commit changes as frequent as you like! I suggest being descriptive in your commit messages, for it is great practice and will come in handy if you want to refer back. 
 
-5. **Open your project in a text editor** (Atom or Sublime Text). This way it will be there all nice and pretty to work with.
+6. **Open your project in a text editor** (Atom or Sublime Text). This way it will be there all nice and pretty to work with.
     * Open your text editor application 
+    * Select `File` > `Open` > navigate to the folder where you cloned your repository in step 3.
+    * Celebrate 🎉 cause we are ready to start coding!!!!!!!
