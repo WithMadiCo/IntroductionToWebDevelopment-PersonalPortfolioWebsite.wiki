@@ -32,15 +32,24 @@ There are several different versions of _html_, but someone was very smart and t
 
 ***
 
-### TAGS 
+### ELEMENTS
 
-HTML is built with tags. Tags are keys/hidden instructions on how the web browser should display and format the content. Have you ever seen this when you open Microsoft Word? Think of html tags as a way of select highlighting the words you want to **bold** or _italicize_. 
+**Elements** are the building blocks of HTML, the pieces of equipment you'll need to format your content in the way that you want. Have you ever seen this when you open Microsoft Word? Think of html elements as the list of text display options on the right, like _Heading 1_, _Title_, and _Subtitle_. 
 
 ![MicrosoftWord](https://github.com/madipfaff/betateam/blob/master/MicrosoftWord.png)
 
-Tags are often denoted by an opening and closing tag. An opening tag is written with `<tag>`, enclosing the type of HTML tag within the "<>"'s. The closing tag is almost exactly the same, containing the same HTML tag in the middle of the "<>"'s, but also include a forward-slash (/) character `</tag>`. The forward-slash character is often referred to as the "close" or "end" character. 
+***
+
+### TAGS 
+
+Elements are formatted in your `index.html` file by a way of **tags**. These are keys/hidden instructions on how the web browser should display and format the content. In the Microsoft Word example above, tags are the method of select highlighting the words you want to attach a specific format/element to (like **bold** or _italicize_). 
+
+Tags are often denoted by an opening and closing tag, with the content to be formatted in betweet. An opening tag is written with `<element>`, enclosing the type of HTML _element_ within the "<>"'s. The closing tag is almost exactly the same, containing the same HTML element in the middle of the "<>"'s, but also include a forward-slash (/) character `</element>`. The forward-slash character is often referred to as the "close" or "end" character. In the most basic form, you'll see `<someElement>blah blah content blah blah blah</someElement>`.
 
 _There are some tags that do not have an opening **and** a closing tag, because in certain cases the closing tag is not necessary._
+
+👍 Let's add them to our `index.html` file!
+
 
 
 
