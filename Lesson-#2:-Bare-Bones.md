@@ -36,6 +36,8 @@ There are several different versions of _html_, but someone was very smart and t
 
 HTML is built with tags. Tags are keys/hidden instructions on how the web browser should display and format the content. Have you ever seen this when you open Microsoft Word? Think of html tags as a way of select highlighting the words you want to **bold** or _italicize_. 
 
+![MicrosoftWord](https://github.com/madipfaff/betateam/blob/master/MicrosoftWord.png)
+
 Tags are often denoted by an opening and closing tag. An opening tag is written with `<tag>`, enclosing the type of HTML tag within the "<>"'s. The closing tag is almost exactly the same, containing the same HTML tag in the middle of the "<>"'s, but also include a forward-slash (/) character `</tag>`. The forward-slash character is often referred to as the "close" or "end" character. 
 
 _There are some tags that do not have an opening **and** a closing tag, because in certain cases the closing tag is not necessary._
