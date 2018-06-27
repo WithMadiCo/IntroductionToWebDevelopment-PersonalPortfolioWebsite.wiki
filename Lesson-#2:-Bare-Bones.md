@@ -38,7 +38,9 @@ HTML is built with tags. Tags are keys/hidden instructions on how the web browse
 
 Tags are often denoted by an opening and closing tag. An opening tag is written with `<tag>`, enclosing the type of HTML tag within the "<>"'s. The closing tag is almost exactly the same, containing the same HTML tag in the middle of the "<>"'s, but also include a forward-slash (/) character `</tag>`. The forward-slash character is often referred to as the "close" or "end" character. 
 
-_There are some tags that do not have an opening **and** a closing tag, because in certain cases the closing tag is not necessary. 
+_There are some tags that do not have an opening **and** a closing tag, because in certain cases the closing tag is not necessary._
+
+
 
 
 
