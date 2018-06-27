@@ -10,7 +10,7 @@
 
 ### Lesson #2
   [Let's Get Down to the Basics](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-Let's-Get-Down-to-the-Basics)  
-  [Bare Bones](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-Bare-Bones)
+  [Bare Bones](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-Bare-Bones)  
   What Goes in the Middle
 
 ***
