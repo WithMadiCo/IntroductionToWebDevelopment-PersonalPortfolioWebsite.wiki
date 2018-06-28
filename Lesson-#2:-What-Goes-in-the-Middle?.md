@@ -32,4 +32,9 @@ I strive to empower you to grow more, to do more, and to become more.
 
 We create a roadmap. A basic outline that describes the direction we're wanting to go in order to bring us to the destination we hope to arrive at. 
 
+Our roadmap is the `index.html` file, with all the words we care to share with the world. 
+
+10. In your `index.html` file, type out all the words you would care to have. You don't have to have it all perfectly written out, but the basic outline of what each section might say. Think about section titles and paragraphs, maybe what photos you would want to include. 
+
+_This step might take a while. Spend your time on it, but it doesn't have to be perfect_. The more you put, the easier it is to work with in the future steps. I'll include an example you can work from.
 
