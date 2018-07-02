@@ -79,7 +79,7 @@ By the end of this lesson, your `index.html` file could look a little something 
       <li>Artificial Intelligence Product Manager</li>
       <li>Financial Project Manager</li>
       <li>Technical Business Analyst</li>
-    <ul>
+    </ul>
 
 
     <!-- ATTACH SOCIAL MEDIAS
@@ -107,4 +107,4 @@ By the end of this lesson, your `index.html` file could look a little something 
 ***
 
 When that page is pulled up in a web browser, it looks like this:
-![EndOfLesson2](https://github.com/madipfaff/betateam/blob/master/assets/wiki/FormattedIndexEndOfLesson2.png)
+![EndOfLesson2](https://github.com/madipfaff/betateam/blob/master/assets/wiki/EndOfLesson2.png)
