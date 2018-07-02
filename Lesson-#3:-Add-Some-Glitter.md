@@ -21,3 +21,29 @@ There are a lot of sites you can venture to in order to get a free layout templa
 
 Take a look at the new `index.html` file that was transferred from the Spectral template. You should recognize some of the html tags, but we've also added in some new ones (remember this is all about connecting the dots). Let's looks at these tags and see how they fit into what we already know.
 
+| NEW TAGS   | DESCRIPTION   |
+| ------------- |:-------------:|
+| `<meta name="METADATA" content="INFORMATION" />` | Describes metadata on page (descriptions, author information, keywords, etc.), can only be in the <head></head> |
+| `<link rel="stylesheet" href="url">` | Links to style sheet |
+| `<script src="url"> SCRIPT </script>` | Include client-side script with Javascript |
+| `<noscript> SCRIPT </noscript>` | Alternate content for users with disabled scripts |
+
+We've also introduced the idea of _Containers_. Containers allow us to separate out sections within our html file with html elements. 
+
+| CONTAINER TAGS   | DESCRIPTION   |
+| ------------- |:-------------:|
+| `<header> ... </header>` | Introductory content |
+| `<nav> ... </nav>` | Navigational links |
+| `<section> ... </section>` | Any specific section (chapters, portions) |
+| `<footer> ... </footer>` | Footer content |
+
+
+***
+
+> "But why does it look so busy?"
+
+Yes, I'm not going to lie to you. This can look pretty overwhelming when you first open it and you're like, "What in the world is going on?!!". 😨 But remember, building blocks and connecting dots. I'm going to show you a fun, little trick that has really helped me discover new things and analyze what's going on in my page. 
+
+### The Inspect Tool
+**Inspect** and **View Page Source** are probably my most favorite web development tools. If you right click on any website, you'll have options similar to these (don't mind the extensions): 
+
