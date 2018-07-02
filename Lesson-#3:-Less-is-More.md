@@ -1,0 +1,3 @@
+- Condense html file
+- Introduce less 
+- teach on iterations 
