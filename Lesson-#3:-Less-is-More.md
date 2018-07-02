@@ -2,7 +2,6 @@ lol 🤣 `less` is actually an extension of css that allows you to do a little m
 
 ***
 
-Put me in the container store and I'm in heaven. I **LOVE** organizing. My mom and husband know how I usually operate. I think I subconsciously leave my room extremely messy just so I can have an even greater level of satisfaction when I (eventually) clean it.
-
+Put me in the container store and I'm in heaven. I **LOVE** organizing. My mom and husband know how I operate. I think I subconsciously leave my room extremely messy just so I can have an even greater level of satisfaction when I (eventually) clean it. So we're going to do my favorite thing and go on a little spring cleaning! 🌸
 
 We're going to condense the files in our project folder. We'll add elements from our `index-lesson2.html` into the formatted `index.html` file. We'll play around with the organizational aspect of the project folder, and just have a fun little _Spring Cleaning_ of our own! 
