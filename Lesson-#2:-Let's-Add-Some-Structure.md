@@ -4,7 +4,9 @@ Below is a table of the different types of elements you can use and how to use t
 
 _I also have a package in my text editor, `language-html`, that offers html language support when you're coding by offering suggestions and descriptions as you go. To install the package in Atom, navigate to the top menu bar > `Atom` > `Preferences` > (a new side bar will pop up on your editor) > `Install` > type `html` in the search bar > Install `language-html`._
 
-We're going to start with the basic html structure. Take your `index.html` file with your "why" and your roadmap and format it in this way.
+We're going to start with the basic html structure. 
+
+11. Take your `index.html` file with your "why" and your roadmap and format it in this way.
 
 ```html
 <!DOCTYPE html>
