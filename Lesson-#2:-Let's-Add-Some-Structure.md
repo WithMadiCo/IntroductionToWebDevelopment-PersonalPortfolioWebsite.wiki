@@ -35,3 +35,6 @@ Every opening tag needs a closing tag, like `<body> WHY ROADMAP </body>`
 | `<ol> <li> list </li> </ol>` | 1. Ordered list of numbered points | 
 | `<br>` | Line break, forcing a new line |
 | `<span style="color:red"> red </span>` | Method to extend CSS style changes to specific text inline |
+
+By the end of this lesson, your page should look a little something like this:
+![EndOfLesson2](https://github.com/madipfaff/betateam/blob/master/assets/wiki/FormattedIndexEndOfLesson2.png)
