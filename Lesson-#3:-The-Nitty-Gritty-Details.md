@@ -1,6 +1,6 @@
-> "But why does it look so busy?"
+> "MADI THERE IS SO MUCH GOING ON HERE!!"
 
-Yes, I'm not going to lie to you. This new `index.html` file can look pretty overwhelming when you first open it and you're like, "What in the world is going on?!!". 😨 But remember, building blocks and connecting dots. I'm going to show you a fun, little trick that has really helped me discover new things and analyze what's going on in my page. 
+Yes, I'm not going to lie to you. This new `index.html` file can look pretty overwhelming when you first open it and you're like, "What in the world is going on?!!". 😨 But remember, building blocks and connecting dots. I'm going to show you a fun, little trick that has really helped me discover new things and analyze what's going on.
 
 ### The Inspect Tool
 **View Page Source** and **Inspect** are probably my most favorite web development tools. If you right click on any website, you'll have options similar to these (don't mind the extensions): 
