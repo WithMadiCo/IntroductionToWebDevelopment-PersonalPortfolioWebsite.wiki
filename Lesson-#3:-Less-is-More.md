@@ -15,3 +15,5 @@ We're going to condense the files in our project folder. We'll play around with 
 We're going to add our customized css sheet to our project folder. CSS files are read in order of precedence from the top down in the way they are included in the html file. 
 
 14. Add another file, `betateam.css` in the folder `assets/css/`. 
+
+oh just wait for this fun!!!!! 
