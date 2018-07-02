@@ -15,9 +15,10 @@
   [Let's Add Some Structure](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-Let's-Add-Some-Structure)
 
 ### Lesson #3  
+  [If Its Not Broke, FIX It!](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-If-Its-Not-Broke,-FIX-It!)  
   [Add Some Glitter](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-Add-Some-Glitter)  
   [The Nitty Gritty Details](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-The-Nitty-Gritty-Details)  
-  Less is More
+  [Less is More](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-Less-is-More)
 
 ***
 
