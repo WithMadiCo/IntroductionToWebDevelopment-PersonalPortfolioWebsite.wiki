@@ -1,0 +1,1 @@
+Have you ever heard of **A/B testing**? Its a term that is commonly used in software development for comparing different versions of a webpage or an app to determine which one performs better. I think this form of experimenting is what makes computer science (and other industries/environments that do A/B testing) incredibly exciting. There's always a better way to solve a 
