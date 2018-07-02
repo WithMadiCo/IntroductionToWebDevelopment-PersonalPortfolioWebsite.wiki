@@ -36,7 +36,7 @@ There are several different versions of _html_, but someone was very smart and t
 
 **Elements** are the building blocks of HTML, the pieces of equipment you'll need to format your content in the way that you want. Have you ever seen this when you open Microsoft Word? Think of html elements as the list of text display options on the right, like _Heading 1_, _Title_, and _Subtitle_. 
 
-![MicrosoftWord](https://github.com/madipfaff/betateam/blob/master/MicrosoftWord.png)
+![MicrosoftWord](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%232/MicrosoftWord.png)
 
 ***
 
