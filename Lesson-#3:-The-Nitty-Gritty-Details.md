@@ -19,9 +19,6 @@ If you select **Inspect**, a section should appear on this page. This is by far 
 * When in `Styles` we can play with the css that specific html elements pull from. Find the `element.style {}` section (this should be at the top of the section).
 * Click inside the two `{   }`'s and type `background-color: blue;`. WOULD YOU LOOK AT THAT?!💙
 
-You can make all the changes you want - move text boxes to the left and right, adding a border around an image, changing the colors of the text. ALL OF IT. However, once you hit refresh all of that fun and play goes away (foreverrrrrr), so if you like something you did be sure to transfer it over to your own .css file. 
-
-This tool has also been the source of my greatest headaches and my longest hours at work, and here's why.
-
+You can make all the changes you want - move text boxes to the left and right, adding a border around an image, changing the colors of the text. **ALL OF IT**. However, once you hit refresh all of that fun and play goes away (foreverrrrrr), so if you like something you did be sure to transfer it over to your own .css file. 
 
 
