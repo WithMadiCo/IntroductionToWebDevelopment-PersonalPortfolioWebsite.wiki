@@ -14,5 +14,5 @@ There are a lot of sites you can venture to in order to get a free layout templa
 1. **Commit `html5up-spectral` unzipped folder to your Github**.  
     * In your current project folder, rename the `index.html` file we worked on in Lesson #2 to `index-lesson2.html`.
     * Unzip the downloaded `html5up-spectral.zip` file from step #1.  
-    * Take all the files/folders in the unzipped folder `html5up-spectral` and add them into your current project folder
+    * Take all the files/folders in the unzipped folder `html5up-spectral` and add them into your current project folder. If you get an error that certain files exist (for example, I already created an `assets` folder in my personal project and Spectral had one as well), drag/drop the folders/files from Spectral's folders into the same folder name within your personal project.
     * Commit changes to add the template into your project folder.
