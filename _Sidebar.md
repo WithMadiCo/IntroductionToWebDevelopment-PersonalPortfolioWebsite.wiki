@@ -15,7 +15,8 @@
   [Let's Add Some Structure](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-Let's-Add-Some-Structure)
 
 ### Lesson #3  
-  Add Some Glitter
+  [Add Some Glitter](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-Add-Some-Glitter)  
+  [The Nitty Gritty Details](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-The-Nitty-Gritty-Details)
 
 ***
 
