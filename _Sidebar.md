@@ -14,6 +14,9 @@
   [What Goes in the Middle?](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-What-Goes-in-the-Middle%3F)  
   [Let's Add Some Structure](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-Let's-Add-Some-Structure)
 
+### Lesson #3  
+  Add Some Glitter
+
 ***
 
 [Glossary](https://github.com/madipfaff/betateam/wiki/Glossary)
