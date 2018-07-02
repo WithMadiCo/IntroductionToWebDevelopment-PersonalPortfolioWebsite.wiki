@@ -16,7 +16,8 @@
 
 ### Lesson #3  
   [Add Some Glitter](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-Add-Some-Glitter)  
-  [The Nitty Gritty Details](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-The-Nitty-Gritty-Details)
+  [The Nitty Gritty Details](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-The-Nitty-Gritty-Details)  
+  Less is More
 
 ***
 
