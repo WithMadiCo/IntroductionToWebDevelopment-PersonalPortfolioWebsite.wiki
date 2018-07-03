@@ -24,6 +24,10 @@ In order to have your personal computer files synced with the files in your Gith
     * Determine where your project folder should reside on your personal computer. This is important for pulling up the project in later steps! 
     * Celebrate 🎉 since your repository is now in the GitHub Desktop application!!! This will allow you to see your code changes in a more visually appealing place. 
 
+If you're still stuck on why we're using GitHub Desktop / how its different than GitHub, watch this below: 
+
+[!GitHub for Noobs (3/4) Using the GitHub Desktop App](http://img.youtube.com/vi/BKr8lbx3uFY/0.jpg)](https://www.youtube.com/watch?v=BKr8lbx3uFY "GitHub for Noobs (3/4) Using the GitHub Desktop App")
+
 Once you've gotten GitHub Desktop all configured, we're going to start the groundwork. For this lesson, we are only going to focus on building one file - the `index.html` file in our own website repository.
 
 5. **Create a new branch** for Lesson #2  
