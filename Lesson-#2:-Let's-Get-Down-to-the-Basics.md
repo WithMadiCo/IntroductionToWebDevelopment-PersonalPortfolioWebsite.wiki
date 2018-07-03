@@ -26,7 +26,7 @@ In order to have your personal computer files synced with the files in your Gith
 
 If you're still stuck on why we're using GitHub Desktop / how its different than GitHub, watch this below: 
 
-[!GitHub for Noobs (3/4) Using the GitHub Desktop App](http://img.youtube.com/vi/BKr8lbx3uFY/0.jpg)](https://www.youtube.com/watch?v=BKr8lbx3uFY "GitHub for Noobs (3/4) Using the GitHub Desktop App")
+[![GitHub for Noobs (3/4) Using the GitHub Desktop App](http://img.youtube.com/vi/BKr8lbx3uFY/0.jpg)](https://www.youtube.com/watch?v=BKr8lbx3uFY "GitHub for Noobs (3/4) Using the GitHub Desktop App")
 
 Once you've gotten GitHub Desktop all configured, we're going to start the groundwork. For this lesson, we are only going to focus on building one file - the `index.html` file in our own website repository.
 
