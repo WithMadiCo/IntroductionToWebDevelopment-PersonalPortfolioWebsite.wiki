@@ -17,6 +17,8 @@ There are a lot of sites you can venture to in order to get a free layout templa
     * Take all the files/folders in the unzipped folder `html5up-spectral` and add them into your current project folder. If you get an error that certain files exist (for example, I already created an `assets` folder in my personal project and Spectral had one as well), drag/drop the folders/files from Spectral's folders into the same folder name within your personal project.
     * Commit changes to add the template into your project folder.
 
+![SpectralImage](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/SpectralExample.png)
+
 ***
 
 Take a look at the new `index.html` file that was transferred from the Spectral template. You should recognize some of the html tags, but we've also added in some new ones (remember this is all about connecting the dots). Let's looks at these tags and see how they fit into what we already know.
