@@ -40,5 +40,7 @@ We are going to be using this branch `Lesson #2` for all of our changes in this 
 
 6. **Open your project in a text editor** (Atom or Sublime Text). This way it will be there all nice and pretty to work with.
     * Open your text editor application 
-    * Select `File` > `Open` > navigate to the folder where you cloned your repository in step 3.
+    * Select `File` > `Open` > navigate to the folder where you cloned your repository in step 3.  
     * Celebrate 🎉 cause we are ready to start coding!!!!!!!
+
+_If you don't remember where you saved your repository, the easiest way to pull up your folder would be from GitHub Desktop. If you right click on the repository, the option to `Open on Atom` will take you straight to the project folder in the Text Editor application._ 
