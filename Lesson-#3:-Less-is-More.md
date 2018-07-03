@@ -22,6 +22,11 @@ We are now entering into the body. Notice how the `<body>` and `<div>` tags do n
 
 But this one got me the first time. I was going through the code and came across this line in the Header section, `<h1><a href="index.html">Spectral</a></h1>`. When I changed it, I had no idea what I actually changed. I pulled up my local index.html file and found that same line with the inspector. I changed it there, and realized you wouldn't be able to see the change until you scroll down since the nav bar is starts as transparent. Header is also commonly used as the nav bar section. 
 
+### Banner 
+![Head](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/ScreenshotBanner.png)
+
+This section is the part you see when you first open the page. Anything in grey you can change to your own content. Depending on what you want to do to this section, you can keep the "HTML5 UP" link and direct the words to a different location (I will be taking that `<a>` tag out).
+
 4. When you've completed merging all your content in the `index-lesson2.html` file to the `index.html`, delete `index-lesson2.html`.
 
 
