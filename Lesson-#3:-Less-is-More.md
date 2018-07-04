@@ -57,6 +57,10 @@ This section of the file is great. Feel free to move around any of the `<li>`'s 
 
 You won't need to touch this section just yet. You can, however, familiarize yourself with the location of where these files are by following the path. Notice the difference in look between the files with `BLAH.min.js` and `BLAH.js`. The `.min.js` files are called minified files. Pretty much someone just sent you a fully constructed lego creation to put on display - you don't need the instructions. The `.js` files are javascript files (which we will touch on next lesson), so don't feel overwhelmed when looking at them. 😄 
 
+
+### Missing Something?
+Did you check out the `elements.html` file in your project folder? (You can access either through `index.html`'s Nav bar menu or through opening the `elements.html` file from your project folder) This is kinda cool and why I like using HTML5 UP templates because it shows you what some of the basic elements look like with their CSS added to it. 
+
 ***
 
 Play around a little bit. Get your content all converted over, but remember there is always time to make it better. Don't spend too much time "perfecting" a section. Understand it and keep moving. You'll be able to build what you want to do much faster if you continue on. 
