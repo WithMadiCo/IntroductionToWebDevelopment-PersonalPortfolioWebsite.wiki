@@ -27,6 +27,11 @@ But this one got me the first time. I was going through the code and came across
 
 This section is the part you see when you first open the page. Anything in grey you can change to your own content. Depending on what you want to do to this section, you can keep the "HTML5 UP" link and direct the words to a different location (I will be taking that `<a>` tag out).
 
+### One
+![Head](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/ScreenshotOne.png)
+
+You don't have to spend your time on it now, but if you want to keep the squares with the icons in the middle the icons can be changed to whatever you want. Looking deeper into this line within unordered list of icons `<li><span class="icon fa-diamond major style1"><span class="label">Lorem</span></span></li>`, let's deep dive into the words within the _class_. `fa-diamond` populates that specific icon of a diamond in the middle of the square. If you want to change that icon to something else, look one the [font-awesome site](https://fontawesome.com/v4.7.0/icons/). I really like this emoji 🌱 so the most similar to that is `fa-pagelines`. 
+
 
 4. When you've completed merging all your content in the `index-lesson2.html` file to the `index.html`, delete `index-lesson2.html`.
 
