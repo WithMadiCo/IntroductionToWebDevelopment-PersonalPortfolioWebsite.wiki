@@ -20,4 +20,5 @@ You technically don't need to create a `.css` file, but your file will look a **
 ***
 
 ### Let's get into this CSS thingy
-We're going to be building upon the `betateam.css` file. 
+We're going to be building upon the `betateam.css` file. This is where people like me spend nearly 95% of their time customizing, fine-tuning, experimenting with all the possibilities. lol. The _Inspect_ tool is your best friend in testing out how certain things look and feel in relation to your page. But first, let's get into the CSS basics...
+
