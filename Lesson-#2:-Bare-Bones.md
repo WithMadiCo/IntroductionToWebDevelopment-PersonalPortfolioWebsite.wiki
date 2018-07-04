@@ -4,7 +4,9 @@ Yes, Yes, YES!!! AHH 😄 THE TIME IS HERE. 👏
 
 As I mentioned in the previous page, we are only focusing on building the `index.html` file, our web page's structure without all the glitter and sparkles ✨. 
 
-7. **Make a new file** in your project folder by selecting `File` > `New File`. Title this new file `index.html`. 
+7. **Make a new file** within your text editor by right clicking the project folder and selecting `New File`. 
+
+8. A prompt will ask you to specify the path of this new file, type `index.html` to title this new file `index.html` in the main folder of your project. 
 
 Now let's play!!! 🙌 
 
@@ -22,7 +24,7 @@ Reason being, the server needs to know how to read the file. It is just like the
 
 There are several different versions of _html_, but someone was very smart and thought instead of typing what version you want to use, it will default to the most recent version (unless explicitly told otherwise). 💡 This line will not be visible when the web page is displayed (do you see it anywhere on this page?). Now go ahead and type `<!DOCTYPE html>` in the first line of your `index.html` file. 
 
-8. We're going to **commit this change** to our `index.html` file to enforce great habits!
+9. We're going to **commit this change** to our `index.html` file to enforce great habits!
     * **Save** the updated `index.html` file
     * Open GitHub Desktop application to your current repository
     * Write a commit message and push the changes by clicking on the `commit` button
