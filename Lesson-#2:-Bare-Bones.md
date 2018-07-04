@@ -4,9 +4,9 @@ Yes, Yes, YES!!! AHH 😄 THE TIME IS HERE. 👏
 
 As I mentioned in the previous page, we are only focusing on building the `index.html` file, our web page's structure without all the glitter and sparkles ✨. 
 
-7. **Make a new file** within your text editor by right clicking the project folder and selecting `New File`. 
+7. **Make a new file** within your text editor by right clicking the project folder and selecting `New File`. ![newfile](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%232/ScreenshotNewFile.png)
 
-8. A prompt will ask you to specify the path of this new file, type `index.html` to title this new file `index.html` in the main folder of your project. 
+8. A prompt will ask you to specify the path of this new file, **type** `index.html` to title this new file `index.html` in the main folder of your project. 
 
 Now let's play!!! 🙌 
 
