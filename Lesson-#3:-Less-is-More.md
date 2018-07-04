@@ -27,6 +27,7 @@ But this one got me the first time. I was going through the code and came across
 
 This section is the part you see when you first open the page. Anything in grey you can change to your own content. Depending on what you want to do to this section, you can keep the "HTML5 UP" link and direct the words to a different location (I will be taking that `<a>` tag out).
 
+
 4. When you've completed merging all your content in the `index-lesson2.html` file to the `index.html`, delete `index-lesson2.html`.
 
 
