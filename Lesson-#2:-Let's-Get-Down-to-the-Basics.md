@@ -15,32 +15,24 @@ When I start a new project or I'm in a new transition or even fine tuning my cra
 In order to have your personal computer files synced with the files in your Github repository, we're going to have to go into **hacker status**😎. I was going to teach y'all how to code from your terminal/command line, but I would rather teach that virtually. Instead we're going to use a tool called **GitHub Desktop**.
 
 1. **Download** GitHub Desktop [here](https://desktop.github.com/)  
-1. **Install** on your computer/ **Authenticate** with your GitHub account [here](https://help.github.com/desktop/guides/getting-started-with-github-desktop/)
-1. **Use the repository** you created from lesson #1 as your project repository for the class. (You can rename the repository to something other than `betateam` if you like). 
-1. Clone the repository to GitHub Desktop
-    * Open GitHub Desktop application
-    * Select `File` > `Clone Repository` to open a list of repositories associated with your GitHub account
-    * In the `Add Create Clone` option in the top of the choice box, select `Clone` and find the repository
-    * Determine where your project folder should reside on your personal computer. This is important for pulling up the project in later steps! 
-    * Celebrate 🎉 since your repository is now in the GitHub Desktop application!!! This will allow you to see your code changes in a more visually appealing place. 
+1. **Install** on your computer.
+1. **Open** the application when it is finished installing. 
+1. **Authenticate** with your GitHub account when prompted
+1. Select **Clone Repository** to take a repository that is already on your GitHub account but you want to copy it to your local computer. ![Installation1](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%232/Github1.png)
+1. **Find** the repository you created from lesson #1 by using the `Filter` box in the `GitHub.com` tab in the popup. ![installation2](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%232/Github2.png)
+1. In the `Local Path` box, determine where your project folder should reside on your personal computer. This is important for pulling up the project in later steps! I usually create a folder on my Desktop for all my GitHub projects.
+1. Click `Clone` to replicate your repository online to one in your local computer. 
+1. Celebrate 🎉 since your repository is now in the GitHub Desktop application!!! This will allow you to see your code changes in a more visually appealing place. This is the screen you should see (or something similar) ![installation3](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%232/Github3.png)
 
-If you're still stuck on why we're using GitHub Desktop / how its different than GitHub, watch this below: 
+If you're still stuck on why we're using GitHub Desktop / how its different than GitHub, read [this](https://help.github.com/desktop/guides/getting-started-with-github-desktop/)and/or watch this below: 
 
 [![GitHub for Noobs (3/4) Using the GitHub Desktop App](http://img.youtube.com/vi/BKr8lbx3uFY/0.jpg)](https://www.youtube.com/watch?v=BKr8lbx3uFY "GitHub for Noobs (3/4) Using the GitHub Desktop App")
 
 Once you've gotten GitHub Desktop all configured, we're going to start the groundwork. For this lesson, we are only going to focus on building one file - the `index.html` file in our own website repository.
 
-5. **Create a new branch** for Lesson #2  
-    * Go to your repository 
-    * Click the drop down at the top of the file list **branch:master**
-    * Type a branch name (it can be anything, I'm using Lesson #2), into the new branch text box. 
-    * Select the blue **Create branch** box to create the new branch
-
-We are going to be using this branch `Lesson #2` for all of our changes in this lesson. Remember you can commit changes as frequent as you like! I suggest being descriptive in your commit messages, for it is great practice and will come in handy if you want to refer back. 
-
-6. **Open your project in a text editor** (Atom or Sublime Text). This way it will be there all nice and pretty to work with.
+10. **Open your project in a text editor** (Atom or Sublime Text). This way it will be there all nice and pretty to work with.
     * Open your text editor application 
     * Select `File` > `Open` > navigate to the folder where you cloned your repository in step 3.  
     * Celebrate 🎉 cause we are ready to start coding!!!!!!!
 
-_If you don't remember where you saved your repository, the easiest way to pull up your folder would be from GitHub Desktop. If you right click on the repository, the option to `Open on Atom` will take you straight to the project folder in the Text Editor application._ 
+_If you don't remember where you saved your repository, the easiest way to pull up your folder would be from GitHub Desktop. If you right click on the repository, the option to `Open on Atom` will take you straight to the project folder in the Text Editor application._ ![installation4](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%232/Github4.png)
