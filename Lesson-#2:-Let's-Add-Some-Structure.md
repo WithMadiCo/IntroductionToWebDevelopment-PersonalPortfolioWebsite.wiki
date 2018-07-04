@@ -6,7 +6,7 @@ _I also have a package in my text editor, `language-html`, that offers html lang
 
 We're going to start with the basic html structure. 
 
-11. **Take your `index.html` file with your "why" and your roadmap and format it in this way**.
+12. **Take your `index.html` file with your "why" and your roadmap and format it in this way**.
 
 ```html
 <!DOCTYPE html>
