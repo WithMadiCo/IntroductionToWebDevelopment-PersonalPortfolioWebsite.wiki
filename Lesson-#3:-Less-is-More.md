@@ -57,14 +57,8 @@ This section of the file is great. Feel free to move around any of the `<li>`'s 
 
 You won't need to touch this section just yet. You can, however, familiarize yourself with the location of where these files are by following the path. Notice the difference in look between the files with `BLAH.min.js` and `BLAH.js`. The `.min.js` files are called minified files. Pretty much someone just sent you a fully constructed lego creation to put on display - you don't need the instructions. The `.js` files are javascript files (which we will touch on next lesson), so don't feel overwhelmed when looking at them. 😄 
 
-4. When you've completed merging all your content in the `index-lesson2.html` file to the `index.html`, delete `index-lesson2.html`.
-
-
 ***
 
-### Adding One More
-We're going to add our customized css sheet to our project folder. CSS files are read in order of precedence from the top down in the way they are included in the html file. 
+Play around a little bit. Get your content all converted over, but remember there is always time to make it better. Don't spend too much time "perfecting" a section. Understand it and keep moving. You'll be able to build what you want to do much faster if you continue on. 
 
-5. Add another file, `betateam.css` in the folder `assets/css/`. 
-
-oh just wait for this fun!!!!! 
+4. When you've completed merging all your content in the `index-lesson2.html` file to the `index.html`, delete `index-lesson2.html`.
