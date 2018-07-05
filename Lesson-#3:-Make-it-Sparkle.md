@@ -26,6 +26,7 @@ CSS is the thing where I can only teach you so much, but then its up to you to b
 
 
 ### Ids and Classes
+![cssstyle](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/cssStyle.png)
 In the previous module, **Less is More**, I briefly mentioned touched on `id` and `class`. These are indicators you can use to attach a specific style to an html element. To describe the style of a **class** in your css file you use a **"."** 
 ```css
 .className {
@@ -64,3 +65,16 @@ body > div > h1 {
   anotherStyle: anotherAttribute;
 }
 ```
+
+### Style Attributes
+Now for what goes inside the {} brackets!! This is where all the fun is. There are endless possibilities for what can go inside, and all you have to ask is "What if". What if you could have an image be your background? What if you had boxes overlap each other? What if this button did something cool whenever someone hovered over it? All these questions can be solved with CSS. I'll share the basics though: Color, Fonts, and Element Box.
+
+#### Colors
+Colors can be described in multiple ways. Whenever you are wanting to assign a specific color to an element you have several options: 
+* basic color names: color names like red, blue, green.
+* HTML5 color names: more descriptive color names like coral or aqua (if it has a name you can find/use it).
+* hexadecimal: #00FF00, #000 are the specific shade of a color as if you were to find it in a color wheel. These are more used if you have a specific brand color and it needs to be exactly the same across all browsers. It can either be represented in a 6 digit or 3 digit number. 
+* RGB: rgb(0,0, 255), similar in use to a hexadecimal, this will represent a specific color. I don't normally use this representation, and stick to the other three.
+
+#### Fonts
+You can actually use any font you like on your website - to an extent. 
