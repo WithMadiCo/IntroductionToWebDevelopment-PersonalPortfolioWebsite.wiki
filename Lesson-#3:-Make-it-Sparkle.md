@@ -80,7 +80,7 @@ Colors can be described in multiple ways. Whenever you are wanting to assign a s
 You can actually use any font you like on your website - to an extent. Fonts belong to a family and here are some of the common families of fonts. 
 ![fontfamilies](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/fontfamilies.png)
 You can also import specific fonts from [Google Fonts](https://fonts.google.com/) by adding it to your project (I recommend putting it in your css file). 
-![googlefonts](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/googlefonts.png)
+![googlefonts](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/GoogleFonts.png)
 
 #### Element Box
 Each element is set up with a similar structure. 
