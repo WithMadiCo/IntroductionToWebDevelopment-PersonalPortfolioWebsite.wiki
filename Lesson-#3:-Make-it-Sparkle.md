@@ -49,4 +49,18 @@ body {
   anotherStyle: anotherAttribute;
 }
 ```
-
+You can also "nest" elements/id/classes inside each other to create a more specific style. For example if you wanted to add a specific style to every `h1` tag that lies within a `div` within the `body`, it would look like this. Take this HTML
+```html
+<body>
+  <div>
+    <hi>This would be the element that would have style</h1>
+  </div>
+</body>
+```
+and this is how you would target that specific div.
+```css
+body > div > h1 {
+  style: attribute;
+  anotherStyle: anotherAttribute;
+}
+```
