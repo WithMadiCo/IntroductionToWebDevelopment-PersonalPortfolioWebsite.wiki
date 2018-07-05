@@ -90,3 +90,8 @@ Each element is set up with a similar structure. It looks a little something lik
 **Border** (in yellow) is the size of the border (if you were to have a thick or a thin border surrounding your element).  
 **Margin** (in orange) is the space from one element to another.  
 **Position** (in white) is the relation of the element on the page.
+
+***
+
+### So What If?
+What do you want to change on your web page? What do you want to create? Dream and let's do it!! Start adding styling in your `betateam.css` to the elements you want to customize to make this website really yours. 😄 
