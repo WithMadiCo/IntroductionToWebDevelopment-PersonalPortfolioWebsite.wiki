@@ -21,6 +21,10 @@
   [Less is More](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-Less-is-More)  
   [Make it Sparkle](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-Make-it-Sparkle)  
 
+### Lesson #4
+  Make it Move  
+  Shine Darling, Shine  
+  
 ***
 
 [Glossary](https://github.com/madipfaff/betateam/wiki/Glossary)
