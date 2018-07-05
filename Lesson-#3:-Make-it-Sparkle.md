@@ -22,3 +22,31 @@ You technically don't need to create a `.css` file, but your file will look a **
 ### Let's get into this CSS thingy
 We're going to be building upon the `betateam.css` file. This is where people like me spend nearly 95% of their time customizing, fine-tuning, experimenting with all the possibilities. lol. The _Inspect_ tool is your best friend in testing out how certain things look and feel in relation to your page. But first, let's get into the CSS basics...
 
+CSS is the thing where I can only teach you so much, but then its up to you to be creative and design your website how you want it. There are so much to CSS that I won't cover in this course, so if you're really into design this would be something you might want to deep dive in. I will however, teach you how to correctly use your `betateam.css` file so you can add to it as you want.
+
+
+### Ids and Classes
+In the previous module, **Less is More**, I briefly mentioned touched on `id` and `class`. These are indicators you can use to attach a specific style to an html element. To describe the style of a **class** in your css file you use a **"."** 
+```css
+.className {
+  style: attribute;
+  anotherStyle: anotherAttribute;
+}
+```
+
+An **Id** looks extremely similar, except it is preceded by a **"#"** instead of a period.
+```css
+#idName {
+  style: attribute;
+  anotherStyle: anotherAttribute;
+}
+```
+
+Anything that inside the {} brackets are part of that named class or id. You can also add styles to general HTML elements like the ones we learned in lesson #2. HTML elements are not preceded by any punctuation, but rather just their element name.
+```css
+body {
+  style: attribute;
+  anotherStyle: anotherAttribute;
+}
+```
+
