@@ -57,7 +57,7 @@ You can also "nest" elements/id/classes inside each other to create a more speci
   </div>
 </body>
 ```
-and this is how you would target that specific div.
+and this is how you would target that specific div. This can get pretty confusing and hard if you're moving around your HTML a lot, so sticking to classes and ids are the best way to go! 
 ```css
 body > div > h1 {
   style: attribute;
