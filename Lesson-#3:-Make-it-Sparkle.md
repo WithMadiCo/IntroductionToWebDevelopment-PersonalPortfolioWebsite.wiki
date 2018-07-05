@@ -77,4 +77,10 @@ Colors can be described in multiple ways. Whenever you are wanting to assign a s
   * **RGB**: `rgb(0,0, 255)`, similar in use to a hexadecimal, this will represent a specific color. I don't normally use this representation, and stick to the other three.
 
 #### Fonts
-You can actually use any font you like on your website - to an extent. 
+You can actually use any font you like on your website - to an extent. Fonts belong to a family and here are some of the common families of fonts. 
+![fontfamilies](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/fontfamilies.png)
+You can also import specific fonts from [Google Fonts](https://fonts.google.com/) by adding it to your project (I recommend putting it in your css file). 
+![googlefonts](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/googlefonts.png)
+
+#### Element Box
+Each element is set up with a similar structure. 
