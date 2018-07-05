@@ -5,7 +5,7 @@ I GOT YOU.. We're going to add our customized css sheet to our project.
 5. In the folder `assets/css/`, add another file: `betateam.css` . 
 6. In your `index.html` file, add this line `<link rel="stylesheet" href="assets/css/betateam.css" />` as it is located in the picture.
 
-![NewCss](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/elementbox.png)
+![NewCss](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/ScreenshotNewCSS.png)
 
 There is a certain order of precedence for CSS files and some special exceptions (that I won't go into much detail). Simply put, when they are mentioned in a html file, the last rule takes precedence. In this case below, the page would first render using the styling found in the `main.css` file. The `<noscript>` tag is only used for when browsers are weird with their settings, so don't pay this too much mind. However, then the page would take whatever is written in the `betateam.css` file and overwrite anything that was first written in the `main.css`. 
 
@@ -83,7 +83,7 @@ You can also import specific fonts from [Google Fonts](https://fonts.google.com/
 ![googlefonts](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/GoogleFonts.png)
 
 #### Element Box
-Each element is set up with a similar structure. It looks a little something like this: ![elementbox](![fontfamilies](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/elementbox.png))
+Each element is set up with a similar structure. It looks a little something like this: ![elementbox](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/elementbox.png)
 
 **Element** (in blue) is the pixel size of the element itself (height x width).  
 **Padding** (in green) is the space between the element and its border.  
