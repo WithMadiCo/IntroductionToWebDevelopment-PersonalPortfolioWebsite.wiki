@@ -5,7 +5,7 @@ I GOT YOU.. We're going to add our customized css sheet to our project.
 5. In the folder `assets/css/`, add another file: `betateam.css` . 
 6. In your `index.html` file, add this line `<link rel="stylesheet" href="assets/css/betateam.css" />` as it is located in the picture.
 
-![NewCss](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/ScreenshotNewCSS.png)
+![NewCss](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/elementbox.png)
 
 There is a certain order of precedence for CSS files and some special exceptions (that I won't go into much detail). Simply put, when they are mentioned in a html file, the last rule takes precedence. In this case below, the page would first render using the styling found in the `main.css` file. The `<noscript>` tag is only used for when browsers are weird with their settings, so don't pay this too much mind. However, then the page would take whatever is written in the `betateam.css` file and overwrite anything that was first written in the `main.css`. 
 
