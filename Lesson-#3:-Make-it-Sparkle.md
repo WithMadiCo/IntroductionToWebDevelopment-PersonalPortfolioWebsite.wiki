@@ -83,4 +83,10 @@ You can also import specific fonts from [Google Fonts](https://fonts.google.com/
 ![googlefonts](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/GoogleFonts.png)
 
 #### Element Box
-Each element is set up with a similar structure. 
+Each element is set up with a similar structure. It looks a little something like this: ![elementbox](![fontfamilies](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%233/elementbox.png))
+
+**Element** (in blue) is the pixel size of the element itself (height x width).  
+**Padding** (in green) is the space between the element and its border.  
+**Border** (in yellow) is the size of the border (if you were to have a thick or a thin border surrounding your element).  
+**Margin** (in orange) is the space from one element to another.  
+**Position** (in white) is the relation of the element on the page.
