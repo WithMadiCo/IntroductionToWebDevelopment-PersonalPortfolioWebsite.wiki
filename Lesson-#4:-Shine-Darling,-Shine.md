@@ -21,3 +21,4 @@ You've put so much time, energy, and effort into this webpage, its time to let o
 5. YOU DID IT!! YOU MADE YOUR WEBSITE!!!! AND ITS LIVE!!!! LIKE WHATTTT!!!! ITS TIME TO SHARE YOUR ACCOMPLISHMENT!!! Tell your mom, your best friend, your school teacher. DM a random person and ask them to check it out. 
 
 Can I be selfish for a minute? Could I be one of the first people you share it with? I WANT TO CELEBRATE WITH YOU! (and I want to send you something special!! 🙊) [CELEBRATE](http://bit.ly/BetaTeamCompletionCelebration)!!!!! 
+[![Celebrate](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%234/TypeformCelebrate.png)](http://bit.ly/BetaTeamCompletionCelebration)
