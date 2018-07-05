@@ -18,4 +18,4 @@ You've put so much time, energy, and effort into this webpage, its time to let o
   * Then when you return to the `Settings` page, this should be what you see in the `Github Pages` section. ![publicpages](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%234/ifpublic.png)
 3. Define the **source**. Click on the drop down box and select the `Master` branch. ![source](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%234/selectsource.png)
 4. This bar should then appear! Meaning your site is **LIVE**!!!! ![live](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%234/SuccessPages.png)
-5. SHARE YOUR ACCOMPLISHMENT!!! YOU DID IT!! YOU MADE YOUR WEBSITE!!!! AND ITS LIVE!!!! LIKE WHATTTT!!!! 
+5. SHARE YOUR ACCOMPLISHMENT!!! YOU DID IT!! YOU MADE YOUR WEBSITE!!!! AND ITS LIVE!!!! LIKE WHATTTT!!!! Can I be selfish? I WANT TO CELEBRATE WITH YOU!!! Can I be one of the first people you share it with? I also want to send you something special!! 🙊 
