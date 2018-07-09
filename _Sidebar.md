@@ -22,7 +22,7 @@
   [Make it Sparkle](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-Make-it-Sparkle)  
 
 ### Lesson #4
-  Make it Move  
+  [Make it Move](https://github.com/madipfaff/betateam/wiki/Lesson-%234:-Make-it-Move) . 
   Shine Darling, Shine  
   
 ***
