@@ -5,5 +5,5 @@ _Feel free to add/update any terms that you need defined or you have a better wa
 
 ***
 
-What's the point of a license? 
+What are **Open Source Licenses** and what's the point? 
 [![Open Source License](http://img.youtube.com/vi/Tyd0FO0tko8/0.jpg)](https://www.youtube.com/watch?v=Tyd0FO0tko8 "Open Source License")
