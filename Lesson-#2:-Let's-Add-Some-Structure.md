@@ -108,3 +108,5 @@ By the end of this lesson, your `index.html` file could look a little something 
 
 When that page is pulled up in a web browser, it looks like this:
 ![EndOfLesson2](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%232/EndOfLesson2.png)
+
+[Next > Lesson #3: If Its Not Broke, FIX It](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-If-Its-Not-Broke,-FIX-It!)
