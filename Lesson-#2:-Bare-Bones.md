@@ -52,8 +52,6 @@ _There are some tags that do not have an opening **and** a closing tag, because 
 
 👍 Let's add them to our `index.html` file!
 
-
-
-
+[Next > Lesson #2: What Goes In The Middle](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-What-Goes-in-the-Middle%3F)
 
 
