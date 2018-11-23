@@ -36,3 +36,5 @@ Once you've gotten GitHub Desktop all configured, we're going to start the groun
     * Celebrate 🎉 cause we are ready to start coding!!!!!!!
 
 _If you don't remember where you saved your repository, the easiest way to pull up your folder would be from GitHub Desktop. If you right click on the repository, the option to `Open on Atom` will take you straight to the project folder in the Text Editor application._ ![installation4](https://github.com/madipfaff/betateam/blob/master/assets/wiki/lesson%232/Github4.png)
+
+[Next > Bare Bones](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-Bare-Bones)
