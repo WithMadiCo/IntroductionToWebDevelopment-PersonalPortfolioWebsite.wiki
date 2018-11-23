@@ -21,4 +21,4 @@ If you select **Inspect**, a section should appear on this page. This is by far 
 
 You can make all the changes you want - move text boxes to the left and right, adding a border around an image, changing the colors of the text. **ALL OF IT**. However, once you hit refresh all of that fun and play goes away (foreverrrrrr), so if you like something you did be sure to transfer it over to your own .css file. 
 
-
+[Next > Lesson #3: Less Is More](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-Less-is-More)
