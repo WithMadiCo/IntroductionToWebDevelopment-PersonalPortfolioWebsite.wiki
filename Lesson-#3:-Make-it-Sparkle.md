@@ -94,4 +94,6 @@ Each element is set up with a similar structure. It looks a little something lik
 ***
 
 ### So What If?
-What do you want to change on your web page? What do you want to create? Dream and let's do it!! Start adding styling in your `betateam.css` to the elements you want to customize to make this website really yours. 😄 
+What do you want to change on your web page? What do you want to create? Dream and let's do it!! Start adding styling in your `betateam.css` to the elements you want to customize to make this website really yours. 😄
+
+[Next > Lesson #4: Make It Move](https://github.com/madipfaff/betateam/wiki/Lesson-%234:-Make-it-Move) 
