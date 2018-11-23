@@ -41,6 +41,6 @@ We've also introduced the idea of _Containers_. Containers allow us to separate 
 
 ***
 
-Overwhelmed? You can do it! 
+Overwhelmed? You can do it!!! 😄 
 
-[Next > Lesson #3: The Nitty Gritty Details](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-The-Nitty-Gritty-Details)!! 😄 
+[Next > Lesson #3: The Nitty Gritty Details](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-The-Nitty-Gritty-Details)
