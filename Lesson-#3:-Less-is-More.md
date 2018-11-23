@@ -66,3 +66,5 @@ Did you check out the `elements.html` file in your project folder? (You can acce
 Play around a little bit. Get your content all converted over, but remember there is always time to make it better. Don't spend too much time "perfecting" a section. Understand it and keep moving. You'll be able to build what you want to do much faster if you continue on. 
 
 4. When you've completed merging all your content in the `index-lesson2.html` file to the `index.html`, delete `index-lesson2.html`.
+
+[Next > Lesson #3: Make It Sparkle](https://github.com/madipfaff/betateam/wiki/Lesson-%233:-Make-it-Sparkle)
