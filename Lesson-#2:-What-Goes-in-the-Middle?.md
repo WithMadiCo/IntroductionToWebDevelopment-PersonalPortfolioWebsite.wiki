@@ -79,3 +79,4 @@ Projects/Experience to mention:
 Add way for individual to connect to email newsletter
 ```
 
+[Next > Lesson #3 Let's Add Some Structure](https://github.com/madipfaff/betateam/wiki/Lesson-%232:-Let's-Add-Some-Structure)
