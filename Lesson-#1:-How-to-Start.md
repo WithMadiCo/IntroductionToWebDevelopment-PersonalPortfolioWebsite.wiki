@@ -1,4 +1,4 @@
-# How do you start? 🤷‍♂️ 
+# How do you start? 🏃 
 
 This question always seemed to be at the forefront of everyone's responses. ❓❔❓ 
 
