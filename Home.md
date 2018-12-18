@@ -10,4 +10,6 @@ You can also `star ⭐️` this repository by clicking the `star` button, so it 
 
 The [Glossary](https://github.com/WithMadiCo/betateam/wiki/Glossary) 📖 is where you can learn more about a specific term being used during class. If there is a term that isn't clearly described or if you have any questions ❓, feel free to ask in the slack channel. **Also** - if you have a better way of explaining a certain term, _please_ add to the definition!!! (I need your help)  
 
+***
+
 [**Let's Get Started**](https://github.com/madipfaff/betateam/wiki/Project-Introduction)
