@@ -12,4 +12,4 @@ The [Glossary](https://github.com/WithMadiCo/betateam/wiki/Glossary) 📖 is whe
 
 ***
 
-[**Let's Get Started**](https://github.com/madipfaff/betateam/wiki/Project-Introduction)
+[Let's Get Started > Project Introduction](https://github.com/madipfaff/betateam/wiki/Project-Introduction)
